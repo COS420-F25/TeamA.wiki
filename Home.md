@@ -1,7 +1,7 @@
 Welcome to the TeamA wiki!
 
 
-# TeamA - Team Asynchronus
+# TeamA - Team Asynchronous
 Code and contents for Team A
 
 # TeamA Mission Statement
