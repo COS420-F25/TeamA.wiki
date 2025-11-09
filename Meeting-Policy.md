@@ -1,5 +1,3 @@
-# Meeting Policy
-
 Meetings are to be held according to the following schedule and during all weeks until the week ending on 12/12/2025.
 Meetings on Saturday and Sunday are optional and held at the team's discretion for when work needs be done synchronously.
 Deviations from this schedule will be allowed under three cases:
