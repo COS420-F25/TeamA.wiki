@@ -1,4 +1,3 @@
-# Quality Checking Policy
 All team members shall have their deliverable work reviewed by another team member. This quality checking process should be conducted by another team member familiar with the work (e.g. doing similar work on that part) for efficiency, and distributed across the team. This quality checking should be complete at least 24 hours before any final review of the whole deliverable done by the team (e.g. before a team deliverable review meeting). This includes reviewing code / pull requests.
 
 The person that did the task will assign a reviewer, by:
